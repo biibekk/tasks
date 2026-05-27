@@ -49,6 +49,16 @@ header {
   box-shadow: 0 4px 10px rgba(var(--primary-rgb), 0.3);
 }
 
+.logo-icon-img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  border-radius: 50%;
+  display: inline-block;
+  vertical-align: middle;
+  background-color: var(--bg); /* support transparent logo elements */
+}
+
 .nav-menu {
   display: flex;
   align-items: center;

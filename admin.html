@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Admin Dashboard | She Can Foundation</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="./src/styles/main.css">
+  <link rel="stylesheet" href="./src/styles/admin.css">
+</head>
+<body>
+
+  <!-- Floating Decorative Blobs -->
+  <div class="floating-blobs">
+    <div class="blob blob-1" aria-hidden="true"></div>
+    <div class="blob blob-2" aria-hidden="true"></div>
+  </div>
+
+  <!-- Navigation Header — Admin Panel -->
+  <header class="admin-header">
+    <!-- Top Admin Context Bar -->
+    <div class="admin-context-bar">
+      <div class="container admin-context-inner">
+        <span class="admin-context-label">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" style="vertical-align: middle; margin-right: 5px;"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+          Secure Admin Panel
+        </span>
+        <a href="./index.html" class="admin-context-link">
+          ← Exit to Public Website
+        </a>
+      </div>
+    </div>
+
+    <div class="container nav-container">
+      <a href="./index.html" class="logo" id="admin-brand-logo">
+        <img src="./src/assets/shecan.png" alt="She Can Logo" class="logo-icon-img"> She Can
+      </a>
+      
+      <div class="nav-actions">
+        <button id="theme-toggle-btn" class="theme-btn" aria-label="Toggle dark/light theme" title="Toggle Theme">
+          <svg class="moon-icon" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+          <svg class="sun-icon" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.46 5.05l-.707-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 100 2h1z" clip-rule="evenodd"></path></svg>
+        </button>
+
+        <a href="./index.html" class="btn btn-secondary" id="btn-view-website">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 5px;"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          View Website
+        </a>
+        <button id="logout-btn" class="btn btn-danger" style="display: none;">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 5px;"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+          Log Out
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Login Section (Visible when NOT logged in) -->
+
+  <section class="admin-login-section" id="login-section">
+    <div class="container login-container">
+      <div class="login-card glass-card">
+        <h2>Admin Authentication</h2>
+        <p>Please enter your administrator credentials to access the submission dashboard.</p>
+        
+        <div id="login-error" class="error-banner" style="display: none;"></div>
+
+        <form id="login-form">
+          <div class="form-group">
+            <label for="login-username" class="form-label">Username</label>
+            <input type="text" id="login-username" class="form-input" placeholder="admin" required autocomplete="username">
+          </div>
+          <div class="form-group">
+            <label for="login-password" class="form-label">Password</label>
+            <input type="password" id="login-password" class="form-input" placeholder="••••••••" required autocomplete="current-password">
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: var(--space-md);">Authenticate</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dashboard Section (Visible when logged in) -->
+  <main class="admin-dashboard-section" id="dashboard-section" style="display: none;">
+    <div class="container">
+      
+      <!-- Welcome Header -->
+      <div class="dashboard-header">
+        <div>
+          <span class="section-tag">Overview</span>
+          <h1 class="dashboard-title">Volunteer & Student Registrations</h1>
+          <p>Review, filter, and manage applicant inquiries for the She Can Foundation cohorts.</p>
+        </div>
+      </div>
+
+      <!-- Metrics Cards -->
+      <div class="metrics-grid">
+        <div class="metric-card glass-card" id="metric-total">
+          <div class="metric-icon" style="background-color: var(--primary-light); color: var(--primary);">📋</div>
+          <div>
+            <span class="metric-label">Total Applications</span>
+            <h3 class="metric-value" id="val-total">0</h3>
+          </div>
+        </div>
+        <div class="metric-card glass-card" id="metric-students">
+          <div class="metric-icon" style="background-color: rgba(99, 102, 241, 0.15); color: #6366f1;">🌱</div>
+          <div>
+            <span class="metric-label">Students / Learners</span>
+            <h3 class="metric-value" id="val-students">0</h3>
+          </div>
+        </div>
+        <div class="metric-card glass-card" id="metric-mentors">
+          <div class="metric-icon" style="background-color: rgba(236, 72, 153, 0.15); color: #ec4899;">🤝</div>
+          <div>
+            <span class="metric-label">Industry Mentors</span>
+            <h3 class="metric-value" id="val-mentors">0</h3>
+          </div>
+        </div>
+        <div class="metric-card glass-card" id="metric-volunteers">
+          <div class="metric-icon" style="background-color: rgba(245, 158, 11, 0.15); color: #f59e0b;">✨</div>
+          <div>
+            <span class="metric-label">Event Volunteers</span>
+            <h3 class="metric-value" id="val-volunteers">0</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chart and Filter Panel -->
+      <div class="dashboard-controls-grid">
+        
+        <!-- Custom SVG Chart Card -->
+        <div class="chart-card glass-card">
+          <h4>Application Demographics</h4>
+          <p class="chart-subtitle">Distribution ratio of applicant interests</p>
+          <div class="chart-container" id="chart-wrapper">
+            <!-- SVG chart will be dynamically injected here -->
+          </div>
+        </div>
+
+        <!-- Search & Filter Controls -->
+        <div class="filters-card glass-card">
+          <h4>Filter Registry</h4>
+          <p class="chart-subtitle">Search terms are matched instantly</p>
+          
+          <div class="form-group" style="margin-top: var(--space-md);">
+            <label for="filter-search" class="form-label">Search Applicant</label>
+            <input type="text" id="filter-search" class="form-input" placeholder="Search by name or email...">
+          </div>
+
+          <div class="form-group">
+            <label for="filter-role" class="form-label">Joining Role</label>
+            <select id="filter-role" class="form-input">
+              <option value="all">All Roles</option>
+              <option value="student">Students</option>
+              <option value="mentor">Mentors</option>
+              <option value="volunteer">Volunteers</option>
+            </select>
+          </div>
+
+          <button id="btn-reset-filters" class="btn btn-secondary" style="width: 100%;">Reset Filters</button>
+        </div>
+      </div>
+
+      <!-- Submissions Table Card -->
+      <div class="table-card glass-card">
+        <div class="table-header">
+          <h4>Applicant Records</h4>
+          <span class="record-count" id="filtered-count">Showing 0 of 0 entries</span>
+        </div>
+
+        <div class="table-wrapper">
+          <table class="submissions-table" id="submissions-table">
+            <thead>
+              <tr>
+                <th>Applicant</th>
+                <th>Desired Role</th>
+                <th>Message / Background</th>
+                <th>Applied Date</th>
+                <th style="text-align: center;">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="table-body">
+              <!-- Submissions rows will be dynamically injected here -->
+            </tbody>
+          </table>
+        </div>
+        
+        <!-- Empty State Container -->
+        <div class="table-empty-state" id="table-empty" style="display: none;">
+          <div class="empty-icon">📂</div>
+          <h4>No Registrations Found</h4>
+          <p>Try resetting your search filters or check back later for submissions.</p>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Delete Confirmation Modal (Custom dialog) -->
+  <div class="modal-backdrop" id="delete-modal" style="display: none;">
+    <div class="modal-card glass-card">
+      <div class="modal-header">
+        <h4 style="margin: 0; color: #ef4444;">Confirm Deletion</h4>
+      </div>
+      <div class="modal-body">
+        <p>Are you sure you want to permanently delete this application record from the database? This action cannot be undone.</p>
+        <div class="delete-applicant-preview" id="delete-preview"></div>
+      </div>
+      <div class="modal-footer">
+        <button id="btn-delete-cancel" class="btn btn-secondary">Cancel</button>
+        <button id="btn-delete-confirm" class="btn btn-primary" style="background-color: #ef4444; border-color: #ef4444;">Delete Permanently</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Entry Script -->
+  <script type="module" src="./src/scripts/admin.js"></script>
+</body>
+</html>
