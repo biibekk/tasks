@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>She Can Foundation | Empowering Women & Transforming Futures</title>
+  <meta name="description" content="She Can Foundation is a non-profit organization dedicated to fostering growth, education, and professional development for women, providing a safe space to learn without fear of rejection.">
+  
+  <!-- Open Graph Protocol for social sharing -->
+  <meta property="og:title" content="She Can Foundation - Empowering Women & Transforming Futures">
+  <meta property="og:description" content="Join our community to access free mentorship programs, coding bootcamps, and leadership workshops.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="./src/styles/main.css">
+</head>
+<body>
+
+  <!-- Background Decorative Floating Blobs -->
+  <div class="floating-blobs">
+    <div class="blob blob-1" aria-hidden="true"></div>
+    <div class="blob blob-2" aria-hidden="true"></div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header>
+    <div class="container nav-container">
+      <a href="#home" class="logo" id="nav-brand-logo">
+        <span class="logo-icon" aria-hidden="true">S</span> She Can
+      </a>
+      
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About Us</a></li>
+          <li><a href="#programs" class="nav-link">Programs</a></li>
+          <li><a href="#volunteer" class="nav-link">Join Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Theme Toggle Button -->
+        <button id="theme-toggle-btn" class="theme-btn" aria-label="Toggle dark/light theme" title="Toggle Theme">
+          <!-- Moon Icon (Dark Mode Trigger) -->
+          <svg class="moon-icon" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+          <!-- Sun Icon (Light Mode Trigger) -->
+          <svg class="sun-icon" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.46 5.05l-.707-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 100 2h1z" clip-rule="evenodd"></path></svg>
+        </button>
+
+        <a href="#volunteer" class="btn btn-primary" id="header-cta-btn">Volunteer</a>
+
+        <!-- Hamburger Icon for Mobile Menu -->
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="home">
+    <div class="container hero-grid">
+      <div class="hero-content animate-on-scroll">
+        <div class="badge">
+          <span class="badge-dot"></span> Empowering Next-Gen Female Leaders
+        </div>
+        <h1 class="hero-title">A Safe Space to <span class="gradient-text">Learn, Grow</span> and Lead.</h1>
+        <p class="hero-subtitle">
+          She Can Foundation provides zero-barrier opportunities for women and non-binary individuals. Gain technical skills, professional mentorship, and leadership experience without fear of rejection.
+        </p>
+        <div class="hero-actions">
+          <a href="#volunteer" class="btn btn-primary" id="hero-btn-join">Join Our Community</a>
+          <a href="#about" class="btn btn-secondary" id="hero-btn-about">Learn More</a>
+        </div>
+      </div>
+      <div class="hero-image-wrapper animate-on-scroll delay-200">
+        <div class="hero-image-container">
+          <img src="./src/assets/hero_illustration.png" alt="Diverse group of women collaborating on laptops and mentoring each other" class="hero-image" id="hero-image-display">
+          <div class="hero-glow" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div class="about-info animate-on-scroll">
+        <span class="section-tag">Who We Are</span>
+        <h2 class="section-title">Redefining Education & Support</h2>
+        <p class="about-text">
+          She Can Foundation was built out of a fundamental belief: every woman deserves a fair opportunity to learn without the pressure of unrealistic standards. 
+        </p>
+        <p class="about-text">
+          We break down standard entry barriers to create a learning playground. From our technical bootcamps to our micro-mentorship program, we foster confidence, professional skills, and life-long community connection.
+        </p>
+        <a href="#programs" class="btn btn-secondary" id="about-btn-programs">Discover Programs</a>
+      </div>
+      
+      <!-- Core Values -->
+      <div class="values-grid animate-on-scroll delay-200">
+        <div class="value-card glass-card" id="value-safe-space">
+          <div class="value-icon" aria-hidden="true">🛡️</div>
+          <h3 class="value-title">Fearless Learning</h3>
+          <p class="value-desc">No applications with unrealistic prerequisites. We learn by trying, validating mistakes, and failing forward.</p>
+        </div>
+        <div class="value-card glass-card" id="value-mentorship">
+          <div class="value-icon" aria-hidden="true">🤝</div>
+          <h3 class="value-title">Active Mentorship</h3>
+          <p class="value-desc">Access to 1-on-1 industry mentors supporting you in building portfolios and coding practices.</p>
+        </div>
+        <div class="value-card glass-card" id="value-skills">
+          <div class="value-icon" aria-hidden="true">💻</div>
+          <h3 class="value-title">Modern Skills</h3>
+          <p class="value-desc">Workshops covering full stack coding, product design, creative branding, and marketing strategies.</p>
+        </div>
+        <div class="value-card glass-card" id="value-network">
+          <div class="value-icon" aria-hidden="true">✨</div>
+          <h3 class="value-title">Global Sisterhood</h3>
+          <p class="value-desc">A vast network of alumni and professionals supporting your career steps and development goals.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs Section -->
+  <section class="section" id="programs" style="background: rgba(var(--primary-rgb), 0.02); position: relative; z-index: 5;">
+    <div class="container">
+      <div class="programs-intro animate-on-scroll">
+        <span class="section-tag">Our Programs</span>
+        <h2 class="section-title">Tailored Initiatives for Impact</h2>
+        <p>Explore opportunities carefully customized to boost your technical knowledge, build networks, and nurture leadership strengths.</p>
+      </div>
+
+      <div class="programs-grid">
+        <!-- Mentorship Card -->
+        <div class="program-card glass-card animate-on-scroll" id="program-mentorship">
+          <div>
+            <div class="program-icon" aria-hidden="true">🌱</div>
+            <h3 class="program-title">Direct Mentorship</h3>
+            <p class="program-desc">Accelerate your journey with active industry practitioners guiding you through real projects and tech reviews.</p>
+          </div>
+          <div class="program-footer">
+            <span class="program-tag">Next cohort starts soon</span>
+            <a href="#volunteer" class="program-link" id="link-program-mentorship">Apply Now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+          </div>
+        </div>
+
+        <!-- Bootcamp Card -->
+        <div class="program-card glass-card animate-on-scroll delay-100" id="program-bootcamp">
+          <div>
+            <div class="program-icon" aria-hidden="true">🚀</div>
+            <h3 class="program-title">Coding Bootcamps</h3>
+            <p class="program-desc">Practical, project-centric programs covering HTML, CSS, JavaScript, and framework basics. Zero experience needed.</p>
+          </div>
+          <div class="program-footer">
+            <span class="program-tag">Web Dev Basics</span>
+            <a href="#volunteer" class="program-link" id="link-program-bootcamp">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+          </div>
+        </div>
+
+        <!-- Leadership Card -->
+        <div class="program-card glass-card animate-on-scroll delay-200" id="program-leadership">
+          <div>
+            <div class="program-icon" aria-hidden="true">🎨</div>
+            <h3 class="program-title">Creative Branding</h3>
+            <p class="program-desc">Master digital design tools, soft-skill presentations, and build a unique visual identity to highlight your value.</p>
+          </div>
+          <div class="program-footer">
+            <span class="program-tag">Design & Branding</span>
+            <a href="#volunteer" class="program-link" id="link-program-leadership">Join Class <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join Us / Volunteer Section -->
+  <section class="section volunteer-section" id="volunteer">
+    <div class="container volunteer-container">
+      <div class="volunteer-info animate-on-scroll">
+        <span class="section-tag">Get Involved</span>
+        <h2 class="section-title">Support the Mission, Shape the Future</h2>
+        <p>Whether you want to learn as a student, guide as a mentor, or help organize events as a volunteer, there is always a space for you at She Can Foundation.</p>
+        
+        <ul class="volunteer-list">
+          <li class="volunteer-item">
+            <div class="volunteer-item-icon" aria-hidden="true">1</div>
+            <div class="volunteer-item-text">
+              <h4>Become a Student</h4>
+              <p>Sign up for our free cohorts, coding bootcamps, and workshops.</p>
+            </div>
+          </li>
+          <li class="volunteer-item">
+            <div class="volunteer-item-icon" aria-hidden="true">2</div>
+            <div class="volunteer-item-text">
+              <h4>Join as a Mentor</h4>
+              <p>Guide young learners and developers, share your industry tips, and inspire career growth.</p>
+            </div>
+          </li>
+          <li class="volunteer-item">
+            <div class="volunteer-item-icon" aria-hidden="true">3</div>
+            <div class="volunteer-item-text">
+              <h4>Volunteer / General Support</h4>
+              <p>Help us manage events, handle graphic designs, run marketing drives, or maintain code bases.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Application Form Card -->
+      <div class="form-card glass-card animate-on-scroll delay-200" id="form-card-container">
+        <!-- Form Element -->
+        <form id="volunteer-form" novalidate>
+          <h3 style="margin-bottom: var(--space-lg); text-align: center;">Join Us Today</h3>
+          
+          <div class="form-group">
+            <label for="vol-name" class="form-label">Full Name *</label>
+            <input type="text" id="vol-name" class="form-input" placeholder="Emma Watson" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="vol-email" class="form-label">Email Address *</label>
+            <input type="email" id="vol-email" class="form-input" placeholder="emma@example.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="vol-role" class="form-label">How would you like to join? *</label>
+            <select id="vol-role" class="form-input" required>
+              <option value="" disabled selected>Select an option</option>
+              <option value="student">As a Student / Learner</option>
+              <option value="mentor">As an Industry Mentor</option>
+              <option value="volunteer">As a general Event Volunteer</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="vol-message" class="form-label">Tell us a bit about yourself</label>
+            <textarea id="vol-message" class="form-input" placeholder="Tell us why you'd like to join and any past interests/background..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%; border: none; font-size: 1rem; padding: var(--space-md);" id="form-submit-btn">
+            Submit Application
+          </button>
+        </form>
+
+        <!-- Success Feedback Container (Initially Hidden) -->
+        <div id="form-success" class="form-success-message">
+          <div class="success-icon" aria-hidden="true">✓</div>
+          <h3>Application Sent!</h3>
+          <p style="margin-top: var(--space-sm); color: var(--text-secondary);"></p>
+          <a href="#home" class="btn btn-secondary" style="margin-top: var(--space-lg);" onclick="location.reload();">Back to Home</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo" id="footer-logo">
+          <span class="logo-icon" aria-hidden="true">S</span> She Can
+        </a>
+        <p>Building zero-barrier learning environments and pathways for women and non-binary people globally.</p>
+        <div class="social-icons">
+          <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Follow us on Twitter">
+            <svg viewBox="0 0 24 24"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg>
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Follow us on LinkedIn">
+            <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Follow us on Instagram">
+            <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#programs">Our Programs</a></li>
+          <li><a href="#volunteer">Join Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Resources</h3>
+        <ul class="footer-links">
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Code Guidelines</a></li>
+          <li><a href="#">Blog Updates</a></li>
+          <li><a href="#">Contact Support</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-newsletter">
+        <h3 class="footer-heading">Stay Connected</h3>
+        <p>Subscribe to our monthly digest of updates, free cohorts, and success stories.</p>
+        <form class="newsletter-form" id="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!'); this.reset();">
+          <input type="email" placeholder="email@example.com" class="newsletter-input" aria-label="Enter email address for newsletter subscription" required>
+          <button type="submit" class="newsletter-btn" aria-label="Submit newsletter form">
+            <svg viewBox="0 0 24 24"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 She Can Foundation. All rights reserved. Made with love for fearless education.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Entry Script -->
+  <script type="module" src="./src/scripts/main.js"></script>
+</body>
+</html>

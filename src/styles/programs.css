@@ -1,0 +1,113 @@
+/* Programs Section Styles */
+
+.programs-intro {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto var(--space-2xl) auto;
+}
+
+.programs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-lg);
+}
+
+.program-card {
+  position: relative;
+  padding: var(--space-xl);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  transition: all var(--transition-normal);
+}
+
+.program-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(var(--primary-rgb), 0.3);
+  box-shadow: 0 12px 40px rgba(var(--primary-rgb), 0.1);
+}
+
+/* Diagonal colored top bar indicator */
+.program-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+}
+
+.program-card:nth-child(2)::before {
+  background: linear-gradient(90deg, var(--secondary), var(--accent));
+}
+
+.program-card:nth-child(3)::before {
+  background: linear-gradient(90deg, var(--accent), var(--primary));
+}
+
+.program-icon {
+  font-size: 2rem;
+  margin-bottom: var(--space-md);
+  display: inline-block;
+}
+
+.program-title {
+  font-size: 1.3rem;
+  margin-bottom: var(--space-sm);
+  color: var(--text-primary);
+}
+
+.program-desc {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  margin-bottom: var(--space-xl);
+}
+
+.program-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.program-link {
+  font-size: 0.9rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2xs);
+  color: var(--primary);
+  cursor: pointer;
+}
+
+.program-link svg {
+  width: 16px;
+  height: 16px;
+  transition: transform var(--transition-fast);
+}
+
+.program-link:hover svg {
+  transform: translateX(4px);
+}
+
+.program-tag {
+  font-size: 0.75rem;
+  padding: var(--space-2xs) var(--space-sm);
+  background-color: var(--primary-light);
+  color: var(--primary);
+  border-radius: var(--radius-full);
+  font-weight: 500;
+}
+
+.program-card:nth-child(2) .program-tag {
+  background-color: var(--secondary-light);
+  color: var(--secondary);
+}
+
+.program-card:nth-child(3) .program-tag {
+  background-color: rgba(var(--accent-rgb), 0.1);
+  color: var(--accent);
+}
