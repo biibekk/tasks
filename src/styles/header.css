@@ -188,3 +188,17 @@ header {
     transform: rotate(45deg) translate(-5px, -6px);
   }
 }
+
+/* Responsive Utilities for Admin Button & Mobile Menu */
+.mobile-only {
+  display: none !important;
+}
+
+@media (max-width: 768px) {
+  .mobile-only {
+    display: block !important;
+  }
+  .desktop-only {
+    display: none !important;
+  }
+}
